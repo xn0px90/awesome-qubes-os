@@ -181,6 +181,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 - [Split GPG](https://www.qubes-os.org/doc/split-gpg/) - Split GPG implements a concept similar to having a smart card with your private GPG keys, except that the role of the “smart card” is played by another Qubes app Qube.
 - [Split SSH](https://deniszanin.com/using-split-ssh-gpg-in-qubes-os) - Split SSH implements a concept similar to having a smart card with your private SSH keys, except that the role of the “smart card” is played by another Qubes AppVM.
 - [Split dm-crypt](https://github.com/rustybird/qubes-split-dm-crypt) - Instead of directly attaching an encrypted LUKS1 partition from a source VM such as sys-usb to a destination VM and decrypting it there.
+- [Reasonably secure online data transport or storage with headless luks container locked with a yubikey and symmetric and asymmetric encryption (Debian)] (https://forum.qubes-os.org/t/reasonably-secure-online-data-transport-or-storage-with-headless-luks-container-locked-with-a-yubikey-and-symmetric-and-asymmetric-encryption-debian/44725) - This guide is not sufficient for journalists, dissidents, activists, or anyone evading a nation-state or well-resourced intelligence/law-enforcement adversary who can be forced under pressure.
 - [U2F proxy](https://www.qubes-os.org/doc/u2f-proxy/) - The Qubes U2F Proxy is a secure proxy intended to make use of U2F two-factor authentication devices with web browsers without exposing the browser to the full USB stack, not unlike the USB keyboard and mouse proxies implemented in Qubes.
 - [Using Multi-Factor Authentication with Qubes](https://github.com/Qubes-Community/Contents/blob/master/docs/security/multifactor-authentication.md) - This page concerns multi-factor authentication for logging into external services, not for logging into Qubes itself.
 - [Using OnlyKey with Qubes OS](https://docs.crp.to/qubes.html) - The following setup instructions walk through the process of configuring dom0 and a USB qube so that OnlyKey will function as a keyboard and be able to communicate with the OnlyKey app (required for TOTP).
@@ -224,6 +225,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 - [Custom App entries for the Q Menu](https://www.qubes-os.org/doc/app-menu-shortcut-troubleshooting/) - App menu shortcut troubleshooting.
 - [xfce dark mode ](https://forum.qubes-os.org/t/guide-xfce-global-dark-mode-in-qubes-4-0-4-1/10757) - Xfce global dark mode in Qubes
 - [Quick Quality-of-Life Improvements](https://forum.qubes-os.org/t/quick-quality-of-life-improvements/23380) - Custom scripts for everyday things.
+- [Xentui](https://forum.qubes-os.org/t/xentui-a-tui-partial-replacement-for-xentop-nice-horizontal-bar-for-used-system-ram-percentage/44735) - TUI partial replacement for xentop - nice horizontal bar for used system RAM percentage
 
 ## GPU
 
