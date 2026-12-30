@@ -119,6 +119,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 - [Fix slow Libreoffice](https://forum.qubes-os.org/t/fix-slow-libreoffice/38035) - Help libre office work faster.
 - [How to create backups in Qubes OS](https://www.youtube.com/watch?v=1YG3U1L3jL8) - Learn how to create a secure, encrypted backup in Qubes OS using an external USB hard drive.
 - [How to restore backups in Qubes OS](https://www.youtube.com/watch?v=R6fIzKUXxcE) - Learn how to restore an encrypted backup in Qubes OS from an external USB hard drive.
+- [How to remove qubes os (Step by Step)](https://www.youtube.com/watch?v=zW-RL3G2gPY) - Remove Qubes-OS installation.
 
 ## Templates
 
