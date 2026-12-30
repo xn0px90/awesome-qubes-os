@@ -117,6 +117,8 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 - [How to migrate qubes to a new computer ](https://forum.qubes-os.org/t/how-to-efficiently-migrate-qubes-to-a-new-computer-with-a-direct-network-connection/23203/2) - How to efficiently migrate qubes to a new computer with a direct network connection
 - [USB MFP printer/scanner](https://forum.qubes-os.org/t/how-to-get-a-usb-mfp-printer-scanner-working-in-r4-2/24520) - How to get a USB MFP printer/scanner working in R4.2
 - [Fix slow Libreoffice](https://forum.qubes-os.org/t/fix-slow-libreoffice/38035) - Help libre office work faster.
+- [How to create backups in Qubes OS](https://www.youtube.com/watch?v=1YG3U1L3jL8) - Learn how to create a secure, encrypted backup in Qubes OS using an external USB hard drive.
+- [How to restore back ups in Qubes OS](https://www.youtube.com/watch?v=R6fIzKUXxcE) - Learn how to restore an encrypted backup in Qubes OS from an external USB hard drive.
 
 ## Templates
 
