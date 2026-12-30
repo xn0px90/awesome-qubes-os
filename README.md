@@ -169,6 +169,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 - [Dom0 secure updates](https://www.qubes-os.org/doc/dom0-secure-updates/) - Updating dom0
 - [Easily NAT qubes port to external network](https://dataswamp.org/~solene/2024-03-06-qubes-os-nat.html) - A script to ease the work of doing a NAT to expose a qube port to the physical network interface. 
 - [Install Qubes OS with boot partition and a detached LUKS header on USB](https://forum.qubes-os.org/t/install-qubes-os-with-boot-partition-and-a-detached-luks-header-on-usb/26366) - The encrypted disk will look like an unused/empty unpartitioned disk.
+-[Encrypted Pool for Secret Hidden LUKS Encrypted AppVMs / Templates / HVMs](https://forum.qubes-os.org/t/encrypted-pool-for-secret-hidden-luks-encrypted-appvms-templates-hvms/42518) - In this guide, we will create an encrypted storage pool for sensitive VMs - such as a vault - that is protected by its own separate LUKS passphrase. 
 - [Firewall](https://www.qubes-os.org/doc/firewall/) - Every Qube in Qubes is connected to the network via a FirewallVM, which is used to enforce network-level policies.
 - [nft Firewall](https://forum.qubes-os.org/t/qubes-os-4-2-nftables-nft-firewall-guide/20933) - This is an example for a TCP redirection, for UDP you would have to replace tcp by udp.
 - [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/) - In Qubes VMs there is no point in isolating the root account from the user account.
@@ -260,6 +261,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 
 - [Mullvad VPN (Fedora38 + WG)](https://mullvad.net/en/help/wireguard-on-qubes-os/) - Privacy-first VPN provider's guide for Qubes OS. This guide bears an optimal method for setting up a WG ProxyVM (i.e `sys-vpn`); you may substitute out Mullvad's WG configuration files in place of your own.
 - [Wireguard setup](https://forum.qubes-os.org/t/wireguard-vpn-setup/19141) - This guide assumes you are using a VPN service that has wireguard support. 
+-[Wireguard VPN setup (4.2 and 4.3)](https://forum.qubes-os.org/t/wireguard-vpn-setup-4-2-and-4-3/19141) - NetworkManager supports Wireguard out of the box! 
 
 ### OpenVPN
 
@@ -288,7 +290,9 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 
 ### Anonymity
 
+- [Qubes OS live mode](https://github.com/nullnullseven/qubes-antiforensic-modes) - dom0 in RAM. Non-persistent Boot. RAM-Wipe. Protection against forensics. Tails mode. Hardening dom0. Root read‑only. Paranoid Security. Ephemeral Encryption
 - [i2p-Whonix](https://forum.qubes-os.org/t/temporary-way-to-run-i2p-on-qubes-whonix/15861) - Temporary way to run i2p on Qubes-Whonix.
+- [sys-i2p](https://forum.qubes-os.org/t/easy-sys-i2p/41997) - Create an i2p-gateway.
 - [ipfs](https://github.com/ipfs/ipfs) - A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.
 - [LocalSend](https://forum.qubes-os.org/t/localsend-file-sharing-locally-with-wifi/29939) -Free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection. Basically, a platform neutral “airdrop”.
 - [Lokinet](https://privsec.dev/posts/qubes/using-lokinet-on-qubes-os) - Lokinet is the reference implementation of LLARP (low latency anonymous routing protocol), a layer 3 onion routing protocol.
