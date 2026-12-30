@@ -378,6 +378,7 @@ Python.
 - [VNC](https://github.com/QubesOS-contrib/qubes-remote-desktop) - SystemD services for creating VNC server session in dom0 or any qube.
 - [Software RAID (mdadm) Qubes Installation Procedure](https://forum.qubes-os.org/t/software-raid-mdadm-qubes-installation-procedure-wip/27886) - CLI & Software Raid installation procedure.
 - [borg-offsite-backup](https://github.com/Rudd-O/borg-offsite-backup) - help back up Qubes VMs and ZFS file systems.
+- [How Ghidra, Qubes OS and Suricata Actually Work](https://www.youtube.com/watch?v=SNRZvgNIPhQ) - A suspicious file lands in your inbox. What does it do, where is it safe to open, and how would you spot it on your network?
 
 
 ## Exploitation Tools
